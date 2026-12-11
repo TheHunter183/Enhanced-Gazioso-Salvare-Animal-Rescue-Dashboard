@@ -1,0 +1,48 @@
+
+/* header container*/
+.header-container {
+display: flex; 
+align-Items: center;
+padding-top: 20px;
+padding-bottom: 20px;
+
+}
+
+/* logo*/
+.header-logo {
+    width: 150px;
+    margin-right: 30px;
+}
+
+/* test*/
+.header-text {
+    margin: 0;
+}
+
+/* radio container*/
+.radio-container{
+    padding: 15px 0;
+    text-align: center;
+}
+
+
+.radio-label{
+    display: inline-block;
+    margin-right: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Chart and map row container*/
+.chart-map-row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.chart-col {
+    flex: 1; 
+    min-width: 0;
+}
